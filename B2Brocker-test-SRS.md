@@ -1,4 +1,4 @@
-# Integration of the Broker's Personal Cabinet with the B2BinPay Payment System
+**Integration of the Broker's Personal Cabinet with the B2BinPay Payment System**
 > Интеграция личного кабинета брокера с платежной системой B2BinPay 
 ## 1. The goal
 The goal is to build an integrated interaction that allows users of the broker’s personal cabinet to top up their accounts with the B2BinPay payment system.
